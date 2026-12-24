@@ -47,7 +47,7 @@ dependencies {
     implementation("dev.langchain4j:langchain4j-community-neo4j:1.25.0-beta35")
 
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit:2.5.0")
-    testImplementation("io.mockk:mockk:1.14.12")
+    testImplementation("io.mockk:mockk:1.14.13")
 }
 
 tasks {
